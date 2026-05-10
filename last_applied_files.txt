@@ -1,0 +1,18 @@
+Rapport d'application des mods
+Date: 2026-05-10T14:36:31
+Dossier du jeu: D:\SteamLibrary\steamapps\common\Arms Trade Tycoon Tanks
+Executable detecte: D:\SteamLibrary\steamapps\common\Arms Trade Tycoon Tanks\Arms Trade Tycoon Tanks.exe
+
+Mods actifs:
+- Extended Nations (extended nations) v1.1
+
+Fichiers copies:
+- [extended nations] Arms Trade Tycoon Tanks_Data/StreamingAssets/aa/StandaloneWindows64/gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle -> D:\SteamLibrary\steamapps\common\Arms Trade Tycoon Tanks\Arms Trade Tycoon Tanks_Data\StreamingAssets\aa\StandaloneWindows64\gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle (remplace un fichier existant)
+  AVERTISSEMENT: fichier sensible: verifier la compatibilite avec la version du jeu
+- [extended nations] Arms Trade Tycoon Tanks_Data/StreamingAssets/aa/StandaloneWindows64/predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle -> D:\SteamLibrary\steamapps\common\Arms Trade Tycoon Tanks\Arms Trade Tycoon Tanks_Data\StreamingAssets\aa\StandaloneWindows64\predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle (remplace un fichier existant)
+  AVERTISSEMENT: fichier sensible: verifier la compatibilite avec la version du jeu
+
+Lecture rapide:
+- Si le jeu vanilla fonctionne mais crash avec mod, testez un seul mod a la fois.
+- Les avertissements ne disent pas qu'un fichier est mauvais, seulement qu'il est sensible.
+- Un fichier Unity sensible incompatible avec la version du jeu peut provoquer UnityCrashHandler.

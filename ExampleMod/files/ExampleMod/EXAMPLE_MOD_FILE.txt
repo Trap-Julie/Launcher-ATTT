@@ -1,0 +1,5 @@
+Ce fichier est un exemple.
+
+Si vous copiez le dossier ExampleMod dans le dossier Mods du jeu et appliquez ce mod, ce fichier sera copie dans:
+
+D:\SteamLibrary\steamapps\common\Arms Trade Tycoon Tanks\ExampleMod\EXAMPLE_MOD_FILE.txt
