@@ -1,0 +1,112 @@
+{
+  "archive_sha256": "fefceacd7c54e4b61ada4a86a94ce13d16e6a94c0de08eea1634254390a1f875",
+  "archived": 22128,
+  "groups": {
+    "audit": 2,
+    "installation": 485,
+    "launcher/main": 8179,
+    "launcher/presentation": 8036,
+    "nations": 4313,
+    "noarms/main": 168,
+    "noarms/presentation": 49,
+    "planner": 1039,
+    "steam": 1
+  },
+  "inventoried": 22272,
+  "inventory_sha256": "4a888754bc61fc244576abda922436e6a78da1f371d22eb44246fb85f4295af3",
+  "matching_sha256": {
+    "flags": {
+      "ARG.png": "fb9732cfba88aa5177749ad412e443fff146a58f4cd0d28bb6be363f8c747957",
+      "BOL.png": "cc2fdfbe67266d8725646a94a542584c27d000084f64c16ebb3b4ddf3a8b24db",
+      "BRE.png": "a5e00f1327846a2ec8fb5c926be8c6550d29aa5d3c78a1b08aff5a5ed2cd6614",
+      "CHL.png": "72c1ecc80ea76aa7b5012e46b9cfc85a98a137012c84249704e08a84a7a2c547",
+      "COL.png": "2d8f9b27641c487f2078cfbce96b5663ef0f01846654c367d6ff2d7804452fba",
+      "COS.png": "939f5173670cde46452c3913a87fe96da8b96c388965d5a8468250fb751ee4c9",
+      "CUB.png": "ec5221be99a0773f0105f03fe216be274f41036054d4fdb606e4dcc9585c64c7",
+      "DOM.png": "2a9d6b1499749afc8b1a6dce6451cbec12aeb9df8257a8ca0421add067fa30f4",
+      "ELS.png": "0eb09eb341c17ea947929a5f573156ec5a6f67af3840308d466d04b7d1aa6a87",
+      "EQU.png": "5adfcdfff364bf0fcd701c2feff9f285482303e7e60defeb1b2491b66b713605",
+      "GUA.png": "817b6c47de684f8541ed917d8ac44fe103012c9ed745b3571f19086118735382",
+      "HAI.png": "2bdb4c41b132655ac413f60c8fa1a1d46847d4701b2119f70604256370302dce",
+      "HON.png": "fd00585e76f4be1f473f01c40ddbea35e8524333620150368c83f96053de7f7d",
+      "NIC.png": "e106acadefe6c8ffb46d0f75cd1c9ce0b2a1df82e020b03177c5e4111fd7c45d",
+      "PAN.png": "6d591305334b540651cf1285f40775eef253a3f7b1b06cbd5d159b95b1610056",
+      "PAR.png": "84e31b49888fe2b1f897164d6960eba99bbcadf806be5a37512c3ca440a00ea1",
+      "PER.png": "e67ec23ac103d2936e425960cd4f9a1f6a156c48002b55ba122c8ba537d84d31",
+      "URU.png": "c7918352a870cf485bd512ee14017c2a2b46c87b8949aa6c13373a53ee19a147",
+      "VEN.png": "1d10898ab02654926caedcb4a6bc92742419c401e165d2bab9defaba9041ea94"
+    },
+    "launcher": {
+      "launcher.py": "a06b5d502ebe7ff9f85e63269e7d9bb6e1fbdfb4f41c0993ebec896b7987c871"
+    },
+    "nations": {
+      "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": "cb02087374e90eb46483eb7b18d9637f2e46a45873b4ba246e5855fc9c23f86c",
+      "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "13c2d76bfdf0ab418d8caf08c06f6515457658a45f91f838530d9beedd6e7b79",
+      "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": "e1dbe57484ed71d8a1534c37efa80aa168efc7b0faeda164ad0bb6ee397304b2"
+    },
+    "noarms": {
+      "components_assets_all_76670a5dd164f7b16e113227a69f2950.bundle": "fc15acebc58e1daa213dc99111c23d49dd9e25754632b9cdba78a37a07cb287e",
+      "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "ebb7dd0e6ffd3a30ca316bffa3807a778bac259e531a729a5de7809b646182e0"
+    }
+  },
+  "packages": {
+    "installation/Mods/NoArmsIncompatibility": {
+      "bundles": {
+        "components_assets_all_76670a5dd164f7b16e113227a69f2950.bundle": "fc15acebc58e1daa213dc99111c23d49dd9e25754632b9cdba78a37a07cb287e",
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "ebb7dd0e6ffd3a30ca316bffa3807a778bac259e531a729a5de7809b646182e0"
+      },
+      "name": "No Arms Incompatibility",
+      "version": "1.2"
+    },
+    "installation/Mods/extended nations": {
+      "bundles": {
+        "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": "cb02087374e90eb46483eb7b18d9637f2e46a45873b4ba246e5855fc9c23f86c",
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "13c2d76bfdf0ab418d8caf08c06f6515457658a45f91f838530d9beedd6e7b79",
+        "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": "e1dbe57484ed71d8a1534c37efa80aa168efc7b0faeda164ad0bb6ee397304b2"
+      },
+      "name": "Extended Nations",
+      "version": "1.1"
+    },
+    "nations/Iran1914": {
+      "bundles": {
+        "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": "4a99c99e8234eb59eded05c26b35d862d8c6a9149ea574a9a57e4480a037e2c1",
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "5dee08c59bc2dc5d94ed0b8c173576f4c97c0a9a654652ce60516fbd0cdf2274",
+        "localization-assets-shared_assets_all.bundle": "c42d999c75055a5c39c2bdbd0d451663c0e1694c3f9a53c2600d16edff6cdfe1",
+        "localization-string-tables-chinese(zh)_assets_all.bundle": "081f4783b9729b63d035891996800c20112a901f3d8bbcdab066baac748db2da",
+        "localization-string-tables-english(en)_assets_all.bundle": "00272e47ba96f7b35f0055c5e9ce7ab7ac97062c9bcbd4eedfc516b7a1f22064",
+        "localization-string-tables-french(fr)_assets_all.bundle": "2dde1ce40c3f448b47141b318e7478223a39d152a28824c6310e5da06a2672a2",
+        "localization-string-tables-german(de)_assets_all.bundle": "a2a011a8cb1d8c6424804768df4839ce92771ea4d42d22f488602975b767e132",
+        "localization-string-tables-polish(pl)_assets_all.bundle": "58853c7a97bc3a7a94ef41b6e43259f02ea51181e2a91cd8aece50242f4f6214",
+        "localization-string-tables-russian(ru)_assets_all.bundle": "2ce8704cffc9fc16d33b004efc3fb6b580f97999b41643d667227928c785956d",
+        "localization-string-tables-spanish(es)_assets_all.bundle": "928f3b1e43c9f5ea0f0b030bbc46870235f82f716b56b1beb6f39c881b9cf3b6",
+        "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": "d912545f656fbebf3df9231928a68e216012b90985b22b94ea04723e153d9315"
+      },
+      "name": "Iran 1914",
+      "version": "1.0"
+    },
+    "nations/extended nations": {
+      "bundles": {
+        "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": "cb02087374e90eb46483eb7b18d9637f2e46a45873b4ba246e5855fc9c23f86c",
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "13c2d76bfdf0ab418d8caf08c06f6515457658a45f91f838530d9beedd6e7b79",
+        "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": "e1dbe57484ed71d8a1534c37efa80aa168efc7b0faeda164ad0bb6ee397304b2"
+      },
+      "name": "Extended Nations",
+      "version": "1.1"
+    },
+    "noarms/main/NoArmsIncompatibility": {
+      "bundles": {
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "46d8c9467a797bd604e9c285b079ffda66d040f27b9b765d1f9eddde908da030"
+      },
+      "name": "No Arms Incompatibility",
+      "version": "1.0"
+    },
+    "noarms/presentation/NoArmsIncompatibility": {
+      "bundles": {
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": "46d8c9467a797bd604e9c285b079ffda66d040f27b9b765d1f9eddde908da030"
+      },
+      "name": "No Arms Incompatibility",
+      "version": "1.0"
+    }
+  },
+  "reference": "uncertified"
+}

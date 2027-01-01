@@ -1,0 +1,13 @@
+{
+  "id": "demo.colors",
+  "api": ">=0.1.0 <0.2.0",
+  "version": "1.0.0",
+  "name": "Exemple de couleur",
+  "author": "ATTT",
+  "description": "Complète la nation du premier exemple.",
+  "capabilities": ["data.patch"],
+  "priority": 1,
+  "requires": {"demo.geography": ">=1.0.0 <2.0.0"},
+  "resources": {},
+  "operations": [{"target": "demo.geography/country/test", "field": "display_color", "value": "#226699"}]
+}

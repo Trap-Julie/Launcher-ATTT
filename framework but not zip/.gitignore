@@ -1,0 +1,9 @@
+private/
+__pycache__/
+*.pyc
+*.zip
+.local/
+s/
+Cartes/
+Mods/
+Journaux/

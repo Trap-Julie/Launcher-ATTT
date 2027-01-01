@@ -1,0 +1,2960 @@
+{
+  "catalog": {
+    "addressables": "1.25.0",
+    "assets": {
+      "CountriesState_Era2_1.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          374
+        ]
+      },
+      "CountriesState_Era2_2.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          375
+        ]
+      },
+      "CountriesState_Era2_3.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          376
+        ]
+      },
+      "CountriesState_Era2_4.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          377
+        ]
+      },
+      "CountriesState_Era3_5.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          378
+        ]
+      },
+      "CountriesState_Era3_6.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          379
+        ]
+      },
+      "CountriesState_Era3_7.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          380
+        ]
+      },
+      "CountriesState_Era3_8.asset": {
+        "bundle": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+        "entries": [
+          381
+        ]
+      },
+      "GameConfig.asset": {
+        "bundle": "gameconfig_assets_all_19d85bc600735bb8c801755f5d5850bb.bundle",
+        "entries": [
+          353
+        ]
+      },
+      "IconsAtlas.spriteatlasv2": {
+        "bundle": "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle",
+        "entries": [
+          4693,
+          4694
+        ]
+      }
+    },
+    "entries": 8516,
+    "files": {
+      "3a4de13e80f654485c95789cad595382_unitybuiltinshaders_dd572f34f286ccabee9e3747bbe96275.bundle": {
+        "actual": 67359,
+        "actual_crc": 2459117215,
+        "crc": 2459117215,
+        "crc_status": "ok",
+        "entry": 0,
+        "size": 67359
+      },
+      "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": {
+        "actual": 5214459,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 1,
+        "historical": {
+          "sha256": "3335c191d6674db442591a4d278c2acd2159c32f541c1b43aff5b673cf990a7d",
+          "size": 4982669
+        },
+        "size": 4982669
+      },
+      "audiochannels_assets_all_34dfb191e30428427b0a1b76177e36b7.bundle": {
+        "actual": 4347,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 2,
+        "size": 4347
+      },
+      "audioconfig_assets_all_ce5b763fa3f9dcc0e50bb84c3c84d59f.bundle": {
+        "actual": 2391,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 3,
+        "size": 2391
+      },
+      "audiosystemtemplates_assets_all_c0581549086e081f755199f9cfb995a4.bundle": {
+        "actual": 4060,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 4,
+        "size": 4060
+      },
+      "b1_assets_all_0813d25cffa9721a5dc86d907a921869.bundle": {
+        "actual": 352396,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 5,
+        "size": 352396
+      },
+      "backgroundclips_assets_all_2bfce153160fda90feeb4f96b328f612.bundle": {
+        "actual": 22524246,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 6,
+        "size": 22524246
+      },
+      "centaur_assets_all_9314b29433f1772ea10862b36df04162.bundle": {
+        "actual": 245583,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 7,
+        "size": 245583
+      },
+      "centipede_assets_all_aa5d63036419120368bed90a36b4ec5e.bundle": {
+        "actual": 143529,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 8,
+        "size": 143529
+      },
+      "cerberus_assets_all_41b3fae6b99abd1b99ac654656b87964.bundle": {
+        "actual": 293304,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 9,
+        "size": 293304
+      },
+      "churchill_assets_all_cb6d3e4962b715eb0c39e4f8e74ff360.bundle": {
+        "actual": 67379,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 10,
+        "size": 67379
+      },
+      "churchillmk2_assets_all_53d3483b955daa010bd2dfe66e434b44.bundle": {
+        "actual": 67522,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 11,
+        "size": 67522
+      },
+      "comet_assets_all_89ea89ac413bcf9c39da7122e9049791.bundle": {
+        "actual": 93898,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 12,
+        "size": 93898
+      },
+      "components_assets_all_838288e2db04ada58756ebe7eeb6874f.bundle": {
+        "actual": 167009208,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 13,
+        "size": 167009208
+      },
+      "cromwell_assets_all_34ff7bae9abde5bcc10db263d46ff0bc.bundle": {
+        "actual": 93743,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 14,
+        "size": 93743
+      },
+      "d1_assets_all_34f1f140c43da486465ed26b43ca91d1.bundle": {
+        "actual": 252360,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 15,
+        "size": 252360
+      },
+      "defaultlocalgroup_assets_all_0426e9a545f8818f9c4b663b390215c6.bundle": {
+        "actual": 767620,
+        "actual_crc": 4096940892,
+        "crc": 4096940892,
+        "crc_status": "ok",
+        "entry": 16,
+        "size": 767620
+      },
+      "design_assets_all_7b2c380242cebeda89649a38537d0761.bundle": {
+        "actual": 40120618,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 17,
+        "size": 40120618
+      },
+      "design_scenes_all_b0e8bdcfeaaab7e5b2a7dc690138a9da.bundle": {
+        "actual": 19817049,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 18,
+        "size": 19817049
+      },
+      "duplicateassetisolation1_assets_all_a69d9acad340a2cda71c8c7ee96a6252.bundle": {
+        "actual": 10379050,
+        "actual_crc": 2120601795,
+        "crc": 2120601795,
+        "crc_status": "ok",
+        "entry": 20,
+        "size": 10379050
+      },
+      "duplicateassetisolation_assets_all_9c82e88ce725a490c8116d9f89f0d598.bundle": {
+        "actual": 2760649708,
+        "actual_crc": 3242055627,
+        "crc": 3242055627,
+        "crc_status": "ok",
+        "entry": 19,
+        "size": 2760649708
+      },
+      "empty_scenes_all_99c9856a6fe9ff492416449ecf2fb99c.bundle": {
+        "actual": 92619,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 21,
+        "size": 92619
+      },
+      "engineering_assets_all_afcee967de1dcee09ce75ff0eb699171.bundle": {
+        "actual": 7056,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 22,
+        "size": 7056
+      },
+      "engineering_scenes_all_226c1aa1319528d39b0c1a028336e261.bundle": {
+        "actual": 19215231,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 23,
+        "size": 19215231
+      },
+      "factorygrounds_scenes_all_f1d19e3a5bd0fdf1c3bbff707d08b46c.bundle": {
+        "actual": 13622825,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 24,
+        "size": 13622825
+      },
+      "gameconfig_assets_all_19d85bc600735bb8c801755f5d5850bb.bundle": {
+        "actual": 699280,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 25,
+        "size": 699280
+      },
+      "h39_assets_all_ec1c4d17e5abd61dda20527caa9aa73d.bundle": {
+        "actual": 149353,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 26,
+        "size": 149353
+      },
+      "hornet_assets_all_d4ccac57201df5a55b59ad2d1fe7be58.bundle": {
+        "actual": 423206,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 27,
+        "size": 423206
+      },
+      "inputactions_assets_all_f0f009fa6720bd109b63021d7c49e46f.bundle": {
+        "actual": 11788,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 28,
+        "size": 11788
+      },
+      "is2_assets_all_cbf4d61bc6a3737a331add4b2f2de40e.bundle": {
+        "actual": 68854,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 29,
+        "size": 68854
+      },
+      "landship_assets_all_e116b4c14a3ffb4e50d021dc3e6dca00.bundle": {
+        "actual": 245633,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 30,
+        "size": 245633
+      },
+      "leichtewagen_assets_all_8349a49bd5cb0a9b9394ecbd0d660d8c.bundle": {
+        "actual": 303891,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 31,
+        "size": 303891
+      },
+      "littlewillie_assets_all_0e0b766bee38ce835bb3ba4e055403ed.bundle": {
+        "actual": 432703,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 32,
+        "size": 432703
+      },
+      "localization-assets-shared_assets_all.bundle": {
+        "actual": 109047,
+        "actual_crc": 2749362562,
+        "crc": 2749362562,
+        "crc_status": "ok",
+        "entry": 33,
+        "historical": {
+          "crc": 2328018814,
+          "sha256": "0ee67ed1651614a330d74e69490b558509b15452a39fda76750f92cbe5dff73a",
+          "size": 108856
+        },
+        "size": 109047
+      },
+      "localization-locales_assets_all.bundle": {
+        "actual": 2783,
+        "actual_crc": 994144242,
+        "crc": 994144242,
+        "crc_status": "ok",
+        "entry": 34,
+        "size": 2783
+      },
+      "localization-string-tables-chinese(zh)_assets_all.bundle": {
+        "actual": 189717,
+        "actual_crc": 1312454652,
+        "crc": 1312454652,
+        "crc_status": "ok",
+        "entry": 35,
+        "historical": {
+          "crc": 1355614669,
+          "sha256": "5596bef79e363eea0d1778605f27710b6583438670190da69fc9e425bec1aef3",
+          "size": 189411
+        },
+        "size": 189717
+      },
+      "localization-string-tables-english(en)_assets_all.bundle": {
+        "actual": 211447,
+        "actual_crc": 906350358,
+        "crc": 906350358,
+        "crc_status": "ok",
+        "entry": 36,
+        "historical": {
+          "crc": 2868207808,
+          "sha256": "81e3ffff729606a60c70c6f4f02f0a555edae403f2f177186a9bc67967356c64",
+          "size": 211110
+        },
+        "size": 211447
+      },
+      "localization-string-tables-french(fr)_assets_all.bundle": {
+        "actual": 216744,
+        "actual_crc": 352849197,
+        "crc": 352849197,
+        "crc_status": "ok",
+        "entry": 37,
+        "historical": {
+          "crc": 314785505,
+          "sha256": "d3888ccc8d87659793353bb667cf828f031726f7c7eb144ddea66b66e57aeb0e",
+          "size": 216426
+        },
+        "size": 216744
+      },
+      "localization-string-tables-german(de)_assets_all.bundle": {
+        "actual": 225500,
+        "actual_crc": 2131098622,
+        "crc": 2131098622,
+        "crc_status": "ok",
+        "entry": 38,
+        "historical": {
+          "crc": 2679758078,
+          "sha256": "0a25b015d994bf23c0c9ecedb1b572ca0d9e79efe1821992fc5ef60ddb02fcb6",
+          "size": 225196
+        },
+        "size": 225500
+      },
+      "localization-string-tables-polish(pl)_assets_all.bundle": {
+        "actual": 221615,
+        "actual_crc": 864252415,
+        "crc": 864252415,
+        "crc_status": "ok",
+        "entry": 39,
+        "historical": {
+          "crc": 2270281051,
+          "sha256": "f6857572bfc296dc725089d34c7170a7cc3d789fe3218ff1387e06fd11a91b88",
+          "size": 221274
+        },
+        "size": 221615
+      },
+      "localization-string-tables-russian(ru)_assets_all.bundle": {
+        "actual": 241488,
+        "actual_crc": 429423497,
+        "crc": 429423497,
+        "crc_status": "ok",
+        "entry": 40,
+        "historical": {
+          "crc": 795004144,
+          "sha256": "95aba0649860867678956fadc9974495a592eb3fbf23337291e7b0d27623557e",
+          "size": 241119
+        },
+        "size": 241488
+      },
+      "localization-string-tables-spanish(es)_assets_all.bundle": {
+        "actual": 212583,
+        "actual_crc": 3311252228,
+        "crc": 3311252228,
+        "crc_status": "ok",
+        "entry": 41,
+        "historical": {
+          "crc": 3162546208,
+          "sha256": "61b8dcfa7df78a7b04c05a66f0d03f15a8c8dbed12c749fee051239afcad1d67",
+          "size": 212229
+        },
+        "size": 212583
+      },
+      "lt_assets_all_faa62da66096740b8f12812ab0c730df.bundle": {
+        "actual": 553637,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 42,
+        "size": 553637
+      },
+      "lutin_assets_all_1cd5638f53e03414ab569ff2a0803658.bundle": {
+        "actual": 449777,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 43,
+        "size": 449777
+      },
+      "m3_assets_all_f2e5c3eda53d9e771893f3fc3e2346ff.bundle": {
+        "actual": 65799,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 44,
+        "size": 65799
+      },
+      "m4_assets_all_37d543849077e18d45128af46b172ff0.bundle": {
+        "actual": 62859,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 45,
+        "size": 62859
+      },
+      "matagot_assets_all_10390ebf4f697d3ba108ef2aa452a0d2.bundle": {
+        "actual": 44260,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 46,
+        "size": 44260
+      },
+      "matilda_assets_all_c258cb0468287035098b74c54c619d83.bundle": {
+        "actual": 64319,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 47,
+        "size": 64319
+      },
+      "modifications_assets_all_656883e26899a9e8bb1e744c0176fe49.bundle": {
+        "actual": 194010462,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 48,
+        "size": 194010462
+      },
+      "nbfz_assets_all_df68fbb3d6860835b6dcfd1dc345e8e8.bundle": {
+        "actual": 228293,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 49,
+        "size": 228293
+      },
+      "noto_sans_cjk_assets_all_af78cedd518326c402dbb347e46ef188.bundle": {
+        "actual": 7900333,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 50,
+        "size": 7900333
+      },
+      "pegasus_assets_all_660c51817a77ddb37f6416275a03dd99.bundle": {
+        "actual": 489819,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 51,
+        "size": 489819
+      },
+      "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": {
+        "actual": 2162129,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 52,
+        "historical": {
+          "sha256": "c2f3155bafa3bbbd060ebcdacd94544f03c8483794d8f0971daabad4c3994dbc",
+          "size": 2170045
+        },
+        "size": 2170045
+      },
+      "pz4_assets_all_ee343f55d0c8da40cb03f18e71365e26.bundle": {
+        "actual": 71936,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 53,
+        "size": 71936
+      },
+      "pztiger_assets_all_9c6dfd07d784f60f4a3f9b5249c7751d.bundle": {
+        "actual": 72125,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 54,
+        "size": 72125
+      },
+      "quinotar_assets_all_2c1c9e162ce3db1fdbfa61bf75fffa88.bundle": {
+        "actual": 45911,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 55,
+        "size": 45911
+      },
+      "reverseengineering_assets_all_e159b39d6cbdfa61033541bd3da54e48.bundle": {
+        "actual": 42439689,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 56,
+        "size": 42439689
+      },
+      "reverseengineering_scenes_all_62ed2eede2836fe0e1636a78c6401957.bundle": {
+        "actual": 26692072,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 57,
+        "size": 26692072
+      },
+      "sandbox_assets_all_29ad12137e84b947c6b3027f0875dc68.bundle": {
+        "actual": 85297207,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 58,
+        "size": 85297207
+      },
+      "sandbox_scenes_all_9ec3dde785747e7813ee9bf16ee6ac6e.bundle": {
+        "actual": 36730813,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 59,
+        "size": 36730813
+      },
+      "satyr_assets_all_6276f48e547d2f7d6782371a3008dba3.bundle": {
+        "actual": 452101,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 60,
+        "size": 452101
+      },
+      "sfx_assets_all_695c3139935e37d08b200982ce6f3ac4.bundle": {
+        "actual": 160412,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 61,
+        "size": 160412
+      },
+      "somua_assets_all_80fd4df3265b941f5e56458b0f18b577.bundle": {
+        "actual": 98290,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 62,
+        "size": 98290
+      },
+      "startmenu_scenes_all_ea101d9a5869896919840610b2f6c70b.bundle": {
+        "actual": 8912812,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 63,
+        "size": 8912812
+      },
+      "t18_assets_all_1a872d204d9ff092283d29d60c60b9f9.bundle": {
+        "actual": 400548,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 64,
+        "size": 400548
+      },
+      "t1e1_assets_all_04f18673fda6177e555c54ea5cc00f88.bundle": {
+        "actual": 57081,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 65,
+        "size": 57081
+      },
+      "t28_assets_all_9579f3110190aa25160108bc24b4217e.bundle": {
+        "actual": 452626,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 66,
+        "size": 452626
+      },
+      "t34_assets_all_9555874ddd40557aa1035416c37603f7.bundle": {
+        "actual": 65310,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 67,
+        "size": 65310
+      },
+      "tadpole_assets_all_6afada1579c43fa3b0026800132881c0.bundle": {
+        "actual": 103205,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 68,
+        "size": 103205
+      },
+      "tankrange_assets_all_3f7e5cb3ce011952bb6b7ca7891b8096.bundle": {
+        "actual": 5248,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 69,
+        "size": 5248
+      },
+      "tankrange_scenes_all_cfd2c1890938f7d88df2c25f3736fe67.bundle": {
+        "actual": 411344307,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 70,
+        "size": 411344307
+      },
+      "templates_assets_all_809db0691b056fa970416b2562581ea4.bundle": {
+        "actual": 9771,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 71,
+        "size": 9771
+      },
+      "tetrarch_assets_all_4f8bbf6d0a23b1e021a99de4c99661ae.bundle": {
+        "actual": 81006,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 72,
+        "size": 81006
+      },
+      "textures_assets_all_bc45dc4510fe4df59e96580d55a3e835.bundle": {
+        "actual": 205354547,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 73,
+        "size": 205354547
+      },
+      "typhon_assets_all_a2afd77f0efb41229484c71419b41a8a.bundle": {
+        "actual": 306238,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 74,
+        "size": 306238
+      },
+      "uberlandwagen_assets_all_dc24e3929a64cfa7d266683c76f032ab.bundle": {
+        "actual": 143017,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 75,
+        "size": 143017
+      },
+      "valentine_assets_all_66f5218bfc07f36378ff4553c4fe33bd.bundle": {
+        "actual": 86066,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 76,
+        "size": 86066
+      },
+      "valentinemk2_assets_all_13432972fa9ffa47b19735869b69fead.bundle": {
+        "actual": 85829,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 77,
+        "size": 85829
+      },
+      "video_assets_all_b8603fcb6932ff7a0b539c6a32fe04cb.bundle": {
+        "actual": 337548450,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 78,
+        "size": 337548450
+      },
+      "views_assets_all_6af3f06b9872cb0da3a243baffcb7872.bundle": {
+        "actual": 57538335,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 79,
+        "size": 57538335
+      },
+      "warhorse_assets_all_d8e37256ae2ef39421f2b23a927a409b.bundle": {
+        "actual": 95919,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 80,
+        "size": 95919
+      },
+      "wasp_assets_all_074caa7d2956eaa0a55994338b182731.bundle": {
+        "actual": 189963,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 81,
+        "size": 189963
+      },
+      "whippet_assets_all_9a7c3c12f4cddcf76aaa58f35e5f1d0c.bundle": {
+        "actual": 250712,
+        "crc": 0,
+        "crc_status": "disabled",
+        "engine": "2022.3.62f3",
+        "entry": 82,
+        "size": 250712
+      }
+    },
+    "sha256": "aa1efef822f4c351c2f050a02b7851285bb1d07e6d2081d58bebf70d31517018"
+  },
+  "config": {
+    "change": 34827,
+    "collections": 99,
+    "components": 249,
+    "countries": 61,
+    "decal_slots": 249,
+    "decals": 19,
+    "entities": 165,
+    "sha256": "2e51bad43b1eda6681e07b1468e06811963b1179bb8adf37dfab9608e55a40c0",
+    "territories": 615
+  },
+  "findings": [
+    {
+      "code": "BUNDLE_OUTSIDE_CATALOG",
+      "level": "warning",
+      "names": [
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle"
+      ],
+      "scope": "installation"
+    },
+    {
+      "actual": 5214459,
+      "code": "SIZE_MISMATCH",
+      "expected": 4982669,
+      "file": "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle",
+      "level": "error",
+      "scope": "installation"
+    },
+    {
+      "actual": 2328018814,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 2749362562,
+      "file": "localization-assets-shared_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 1355614669,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 1312454652,
+      "file": "localization-string-tables-chinese(zh)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 2868207808,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 906350358,
+      "file": "localization-string-tables-english(en)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 314785505,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 352849197,
+      "file": "localization-string-tables-french(fr)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 2679758078,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 2131098622,
+      "file": "localization-string-tables-german(de)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 2270281051,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 864252415,
+      "file": "localization-string-tables-polish(pl)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 795004144,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 429423497,
+      "file": "localization-string-tables-russian(ru)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 3162546208,
+      "code": "HISTORICAL_CRC_MISMATCH",
+      "expected": 3311252228,
+      "file": "localization-string-tables-spanish(es)_assets_all.bundle",
+      "level": "warning",
+      "scope": "installation"
+    },
+    {
+      "actual": 2162129,
+      "code": "SIZE_MISMATCH",
+      "expected": 2170045,
+      "file": "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle",
+      "level": "error",
+      "scope": "installation"
+    },
+    {
+      "code": "MOD_TARGET_OBSOLETE",
+      "file": "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle",
+      "level": "error",
+      "mod": "extended nations",
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MOD_SCHEMA_DRIFT",
+      "fields": {
+        "change": {
+          "actual": 34674,
+          "expected": 34827
+        },
+        "collections": {
+          "actual": 98,
+          "expected": 99
+        },
+        "decal_slots": {
+          "actual": 0,
+          "expected": 249
+        },
+        "decals": {
+          "actual": 0,
+          "expected": 19
+        },
+        "entities": {
+          "actual": 163,
+          "expected": 165
+        }
+      },
+      "level": "error",
+      "mod": "extended nations",
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MOD_TARGET_OBSOLETE",
+      "file": "components_assets_all_76670a5dd164f7b16e113227a69f2950.bundle",
+      "level": "error",
+      "mod": "NoArmsIncompatibility",
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MOD_TARGET_OBSOLETE",
+      "file": "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle",
+      "level": "error",
+      "mod": "NoArmsIncompatibility",
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MOD_SCHEMA_DRIFT",
+      "fields": {
+        "change": {
+          "actual": 34674,
+          "expected": 34827
+        },
+        "collections": {
+          "actual": 98,
+          "expected": 99
+        },
+        "decal_slots": {
+          "actual": 0,
+          "expected": 249
+        },
+        "decals": {
+          "actual": 0,
+          "expected": 19
+        },
+        "entities": {
+          "actual": 163,
+          "expected": 165
+        }
+      },
+      "level": "error",
+      "mod": "NoArmsIncompatibility",
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MOD_TARGET_CONFLICT",
+      "file": "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle",
+      "level": "error",
+      "mods": [
+        "NoArmsIncompatibility",
+        "extended nations"
+      ],
+      "scope": "joint_mod_plan"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era2_1",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era2_1",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era2_1",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era2_2",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era2_2",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era2_2",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era2_3",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era2_3",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era2_3",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era2_4",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era2_4",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era2_4",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era3_5",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era3_5",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era3_5",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era3_6",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era3_6",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era3_6",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era3_7",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era3_7",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era3_7",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_COUNTRIES",
+      "count": 3,
+      "level": "error",
+      "scenario": "CountriesState_Era3_8",
+      "scope": "installation"
+    },
+    {
+      "code": "MISSING_TERRITORIES",
+      "count": 88,
+      "level": "error",
+      "scenario": "CountriesState_Era3_8",
+      "scope": "installation"
+    },
+    {
+      "code": "IDENTITY_CHANGES",
+      "count": 16,
+      "level": "error",
+      "scenario": "CountriesState_Era3_8",
+      "scope": "installation"
+    }
+  ],
+  "inventory": {
+    "crc_checked": 13,
+    "crc_declared": 13,
+    "expected": 83,
+    "missing": [],
+    "outside": [
+      "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle"
+    ],
+    "physical": 84,
+    "size_mismatches": [
+      "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle",
+      "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle"
+    ]
+  },
+  "mode": "full",
+  "mods": [
+    {
+      "config": {
+        "change": 34674,
+        "collections": 98,
+        "components": 249,
+        "countries": 64,
+        "decal_slots": 0,
+        "decals": 0,
+        "entities": 163,
+        "territories": 703
+      },
+      "config_file": "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle",
+      "key": "extended nations",
+      "name": "Extended Nations",
+      "targets": {
+        "atlases_assets_all_6a7ecd0c6c2056c7c36fe3d651db4672.bundle": {
+          "catalogued": true,
+          "same_bytes_on_disk": true,
+          "sha256": "cb02087374e90eb46483eb7b18d9637f2e46a45873b4ba246e5855fc9c23f86c"
+        },
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": {
+          "catalogued": false,
+          "same_bytes_on_disk": true,
+          "sha256": "13c2d76bfdf0ab418d8caf08c06f6515457658a45f91f838530d9beedd6e7b79"
+        },
+        "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": {
+          "catalogued": true,
+          "same_bytes_on_disk": true,
+          "sha256": "e1dbe57484ed71d8a1534c37efa80aa168efc7b0faeda164ad0bb6ee397304b2"
+        }
+      },
+      "version": "1.1"
+    },
+    {
+      "config": {
+        "change": 34674,
+        "collections": 98,
+        "components": 249,
+        "countries": 61,
+        "decal_slots": 0,
+        "decals": 0,
+        "entities": 163,
+        "territories": 615
+      },
+      "config_file": "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle",
+      "key": "NoArmsIncompatibility",
+      "name": "No Arms Incompatibility",
+      "targets": {
+        "components_assets_all_76670a5dd164f7b16e113227a69f2950.bundle": {
+          "catalogued": false,
+          "same_bytes_on_disk": false,
+          "sha256": "fc15acebc58e1daa213dc99111c23d49dd9e25754632b9cdba78a37a07cb287e"
+        },
+        "gameconfig_assets_all_fe27a144bb19fbcd608bb9e68bda8101.bundle": {
+          "catalogued": false,
+          "same_bytes_on_disk": false,
+          "sha256": "ebb7dd0e6ffd3a30ca316bffa3807a778bac259e531a729a5de7809b646182e0"
+        }
+      },
+      "version": "1.2"
+    }
+  ],
+  "plan": {
+    "blockers": [
+      "IDENTITY_CHANGES",
+      "MISSING_COUNTRIES",
+      "MISSING_TERRITORIES",
+      "MOD_SCHEMA_DRIFT",
+      "MOD_TARGET_CONFLICT",
+      "MOD_TARGET_OBSOLETE",
+      "SIZE_MISMATCH"
+    ],
+    "can_activate": false,
+    "operations": [],
+    "partial": false,
+    "status": "blocked"
+  },
+  "planner": {
+    "cities": {
+      "additions": 76,
+      "external": 13,
+      "total": 697
+    },
+    "coordinates": "ATTT_WORLD",
+    "countries": {
+      "additions": 19,
+      "external": 2,
+      "total": 49
+    },
+    "flag_hashes": {
+      "ARG": "fb9732cfba88aa5177749ad412e443fff146a58f4cd0d28bb6be363f8c747957",
+      "BOL": "cc2fdfbe67266d8725646a94a542584c27d000084f64c16ebb3b4ddf3a8b24db",
+      "BRE": "a5e00f1327846a2ec8fb5c926be8c6550d29aa5d3c78a1b08aff5a5ed2cd6614",
+      "CHL": "72c1ecc80ea76aa7b5012e46b9cfc85a98a137012c84249704e08a84a7a2c547",
+      "COL": "2d8f9b27641c487f2078cfbce96b5663ef0f01846654c367d6ff2d7804452fba",
+      "COS": "939f5173670cde46452c3913a87fe96da8b96c388965d5a8468250fb751ee4c9",
+      "CUB": "ec5221be99a0773f0105f03fe216be274f41036054d4fdb606e4dcc9585c64c7",
+      "DOM": "2a9d6b1499749afc8b1a6dce6451cbec12aeb9df8257a8ca0421add067fa30f4",
+      "ELS": "0eb09eb341c17ea947929a5f573156ec5a6f67af3840308d466d04b7d1aa6a87",
+      "EQU": "5adfcdfff364bf0fcd701c2feff9f285482303e7e60defeb1b2491b66b713605",
+      "GUA": "817b6c47de684f8541ed917d8ac44fe103012c9ed745b3571f19086118735382",
+      "HAI": "2bdb4c41b132655ac413f60c8fa1a1d46847d4701b2119f70604256370302dce",
+      "HON": "fd00585e76f4be1f473f01c40ddbea35e8524333620150368c83f96053de7f7d",
+      "NIC": "e106acadefe6c8ffb46d0f75cd1c9ce0b2a1df82e020b03177c5e4111fd7c45d",
+      "PAN": "6d591305334b540651cf1285f40775eef253a3f7b1b06cbd5d159b95b1610056",
+      "PAR": "84e31b49888fe2b1f897164d6960eba99bbcadf806be5a37512c3ca440a00ea1",
+      "PER": "e67ec23ac103d2936e425960cd4f9a1f6a156c48002b55ba122c8ba537d84d31",
+      "URU": "c7918352a870cf485bd512ee14017c2a2b46c87b8949aa6c13373a53ee19a147",
+      "VEN": "1d10898ab02654926caedcb4a6bc92742419c401e165d2bab9defaba9041ea94"
+    },
+    "project": "Extended_nation_mod.json",
+    "sha256": "1c30885bdfcbacdc07afc843f7bc5a82ec62d8a90b195e29b40e088647552636",
+    "suppressed": [
+      "T189_MONTENEGRO"
+    ]
+  },
+  "profile": "steam-23853469",
+  "reference": "uncertified",
+  "scenarios": {
+    "CountriesState_Era2_1": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era2_2": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era2_3": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era2_4": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era3_5": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era3_6": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era3_7": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    },
+    "CountriesState_Era3_8": {
+      "countries": 62,
+      "dangling_capitals": [],
+      "dangling_ownership": [],
+      "historical": {
+        "countries": 57,
+        "missing_countries": [],
+        "missing_territories": [],
+        "territories": 615
+      },
+      "identity_changes": [
+        {
+          "capital": 658,
+          "id": 34,
+          "origin": "El Salvador",
+          "selected": "SMorocco"
+        },
+        {
+          "capital": 659,
+          "id": 35,
+          "origin": "Honduras",
+          "selected": "Morocco"
+        },
+        {
+          "capital": 661,
+          "id": 36,
+          "origin": "Costa Rica",
+          "selected": "Algeria"
+        },
+        {
+          "capital": 660,
+          "id": 37,
+          "origin": "Nicaragua",
+          "selected": "Tynisia"
+        },
+        {
+          "capital": 663,
+          "id": 38,
+          "origin": "Panama",
+          "selected": "Oro"
+        },
+        {
+          "capital": 665,
+          "id": 39,
+          "origin": "Cuba",
+          "selected": "Gambia"
+        },
+        {
+          "capital": 667,
+          "id": 40,
+          "origin": "Haiti",
+          "selected": "Portguinea"
+        },
+        {
+          "capital": 668,
+          "id": 41,
+          "origin": "Dominican Republic",
+          "selected": "Sierraleona"
+        },
+        {
+          "capital": 679,
+          "id": 42,
+          "origin": "Venezuela",
+          "selected": "Goldcoast"
+        },
+        {
+          "capital": 684,
+          "id": 43,
+          "origin": "Colombia",
+          "selected": "Togoland"
+        },
+        {
+          "capital": 707,
+          "id": 44,
+          "origin": "Paraguay",
+          "selected": "Nigeria"
+        },
+        {
+          "capital": 696,
+          "id": 45,
+          "origin": "Uruguay",
+          "selected": "Westafrica"
+        },
+        {
+          "capital": 710,
+          "id": 46,
+          "origin": "Chile",
+          "selected": "Libya"
+        },
+        {
+          "capital": 715,
+          "id": 47,
+          "origin": "Bolivia",
+          "selected": "Egypt"
+        },
+        {
+          "capital": 691,
+          "id": 48,
+          "origin": "Peru",
+          "selected": "Kamerun"
+        },
+        {
+          "capital": 689,
+          "id": 49,
+          "origin": "Ecuador",
+          "selected": "Equatorialafrica"
+        }
+      ],
+      "missing_countries": [
+        6,
+        11,
+        64
+      ],
+      "missing_territories": [
+        644,
+        645,
+        646,
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664,
+        665,
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672,
+        673,
+        674,
+        675,
+        676,
+        677,
+        678,
+        679,
+        680,
+        681,
+        682,
+        683,
+        684,
+        685,
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694,
+        695,
+        696,
+        697,
+        698,
+        699,
+        700,
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707,
+        708,
+        709,
+        710,
+        711,
+        712,
+        713,
+        714,
+        715,
+        716,
+        717,
+        718,
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727,
+        728,
+        729,
+        730,
+        731
+      ],
+      "origin_references": {
+        "missing_countries": [],
+        "missing_territories": []
+      },
+      "territories": 703
+    }
+  },
+  "schema": "attt.diagnostic/0.1",
+  "state_sources": {
+    "predefinedstates_assets_all_8d58d94a0750da7d50e0bc271d594a72.bundle": {
+      "mod": "extended nations",
+      "sha256": "e1dbe57484ed71d8a1534c37efa80aa168efc7b0faeda164ad0bb6ee397304b2"
+    }
+  },
+  "steam": {
+    "appid": "1662210",
+    "buildid": "23853469",
+    "installdir": "Arms Trade Tycoon Tanks"
+  }
+}

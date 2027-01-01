@@ -1,0 +1,12 @@
+{
+  "id": "demo.geography",
+  "api": ">=0.1.0 <0.2.0",
+  "version": "1.0.0",
+  "name": "Exemple géographique",
+  "author": "ATTT",
+  "description": "Exemple de modification déclarative pour le plan hors jeu.",
+  "capabilities": ["data.patch"],
+  "priority": 5,
+  "resources": {},
+  "operations": [{"target": "demo.geography/country/test", "field": "name", "value": "République du Lac"}]
+}
