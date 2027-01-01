@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ATTT • diagnostic hors jeu 0.1",
+  "type": "object",
+  "required": ["schema", "mode", "profile", "steam", "reference", "catalog", "inventory", "state_sources", "mods", "scenarios", "findings", "plan"],
+  "properties": {
+    "schema": {"const": "attt.diagnostic/0.1"},
+    "mode": {"enum": ["quick", "full"]},
+    "profile": {"type": "string"},
+    "steam": {"type": "object"},
+    "reference": {"const": "uncertified"},
+    "catalog": {
+      "type": "object",
+      "properties": {
+        "entries": {"type": "integer", "minimum": 1},
+        "sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+        "assets": {"type": "object"},
+        "files": {"type": "object"}
+      }
+    },
+    "inventory": {
+      "type": "object",
+      "properties": {
+        "expected": {"type": "integer"},
+        "physical": {"type": "integer"},
+        "outside": {"$ref": "#/$defs/names"},
+        "missing": {"$ref": "#/$defs/names"},
+        "size_mismatches": {"$ref": "#/$defs/names"},
+        "crc_checked": {"type": "integer"},
+        "crc_declared": {"type": "integer"}
+      }
+    },
+    "state_sources": {"type": "object"},
+    "config": {"type": "object"},
+    "mods": {"type": "array", "items": {"type": "object"}},
+    "planner": {"type": "object"},
+    "scenarios": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["countries", "territories", "missing_countries", "missing_territories", "identity_changes", "dangling_capitals", "dangling_ownership"],
+        "properties": {
+          "countries": {"type": "integer"},
+          "territories": {"type": "integer"},
+          "missing_countries": {"$ref": "#/$defs/ids"},
+          "missing_territories": {"$ref": "#/$defs/ids"},
+          "dangling_capitals": {"$ref": "#/$defs/ids"},
+          "dangling_ownership": {"$ref": "#/$defs/ids"},
+          "identity_changes": {
+            "type": ["array", "null"],
+            "items": {
+              "type": "object",
+              "required": ["id", "selected", "origin", "capital"],
+              "properties": {
+                "id": {"type": "integer"},
+                "selected": {"type": "string"},
+                "origin": {"type": "string"},
+                "capital": {"type": "integer"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["code", "level", "scope"],
+        "properties": {
+          "code": {"type": "string"},
+          "level": {"enum": ["error", "warning"]},
+          "scope": {"enum": ["installation", "joint_mod_plan", "planner"]}
+        }
+      }
+    },
+    "plan": {
+      "type": "object",
+      "required": ["status", "blockers", "operations", "can_activate", "partial"],
+      "properties": {
+        "status": {"enum": ["blocked", "partial", "checked"]},
+        "blockers": {"$ref": "#/$defs/names"},
+        "operations": {"const": []},
+        "can_activate": {"const": false},
+        "partial": {"type": "boolean"}
+      }
+    }
+  },
+  "$defs": {
+    "names": {"type": "array", "items": {"type": "string"}},
+    "ids": {"type": "array", "uniqueItems": true, "items": {"type": "integer"}}
+  }
+}
